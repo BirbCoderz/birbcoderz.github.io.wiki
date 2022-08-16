@@ -1,0 +1,1 @@
+Welcome to the wiki! This is a helpful guide about my website, birbcoderz.github.io!
